@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+. {
+  font-family: Saira, sans-serif;
+}
+
+@theme {
+  --color-dark-100: #1a1a1a;
+  --color-dark-200: #1f1f1f;
+  --color-dark-300: #2d2d2d;
+  --color-dark-400: #3d3d3d;
+  --color-purple: #8b5cf6;
+  --color-pink: #ec4899;
+  --color-plue: #3b82f6;
+}
+/*
+
+/*
+.typewriter {
+  overflow: hidden;
+  border-right: 2px solid #8b5cf6;
+  white-space: nowrap;
+  width: 0;
+  animation: typing 3s steps(35, end) forwards, blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 60%; }
+}
+
+@keyframes blink-caret {
+  50% { border-color: transparent; }
+} */
+/* .rafiq {
+  overflow: hidden;
+  border-right: 0.15em solid #8b5cf6;
+  white-space: nowrap;
+  width: 0;
+  animation: typing 3s steps(20, end) forwards, blink-caret 0.75s step-end 4;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 20ch;
+  }
+}
+
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #8b5cf6;
+  }
+} */
+/* .full {
+  overflow: hidden;
+  border-right: 0.15em solid #8b5cf6;
+  white-space: normal;
+  display: inline-block;
+  animation: typing 4s steps(40, end) forwards,
+    blink-caret 1.15s step-end infinite;
+}
+
+@keyframes typing {
+  from {
+    max-height: 0;
+  }
+  to {
+    max-height: 200px;
+  }
+} */
+
+.rafiq {
+  overflow: hidden;
+  border-right: 0.15em solid #8b5cf6;
+  white-space: nowrap;
+  width: 0;
+  animation: typingOne 3s steps(20, end) forwards, blink-caret 0.75s step-end 4;
+}
+
+@keyframes typingOne {
+  from {
+    width: 0;
+  }
+  to {
+    width: 20ch;
+  }
+}
+
+.full {
+  overflow: hidden;
+
+  white-space: normal;
+  display: inline-block;
+  animation: typingTwo 4s steps(40, end) forwards,
+    blink-caret 1.15s step-end infinite;
+}
+
+@keyframes typingTwo {
+  from {
+    max-height: 0;
+  }
+  to {
+    max-height: 100px;
+  }
+}
